@@ -1,0 +1,20 @@
+﻿  Source.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h(130,1): warning C4005: 'APIENTRY': 巨集重複定義
+C:\Users\ricky\Downloads\HW\CG\hw5\final\Library\glfw\include\GLFW\glfw3.h(123,1): message : 請參閱 'APIENTRY' 之前的定義
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(327,29): warning C4267: '=': 將 'size_t' 轉換為 'GLuint'，資料可能遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(328,32): warning C4267: '=': 將 'size_t' 轉換為 'GLuint'，資料可能遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(378,28): warning C4244: '正在初始化': 將 'int' 轉換為 'float'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(609,24): warning C4244: '引數': 將 'double' 轉換為 'GLfloat'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(650,14): warning C4244: '正在初始化': 將 'double' 轉換為 'float'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(669,25): warning C4244: '引數': 將 'double' 轉換為 'GLfloat'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(710,21): warning C4244: '=': 將 'double' 轉換為 'float'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(726,25): warning C4244: '引數': 將 'double' 轉換為 'GLfloat'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(770,28): warning C4244: '引數': 將 'double' 轉換為 'float'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(775,29): warning C4244: '引數': 將 'double' 轉換為 'float'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(780,27): warning C4244: '引數': 將 'double' 轉換為 'float'，由於類型不同，可能導致資料遺失
+C:\Users\ricky\Downloads\HW\CG\hw5\final\GLSL_OceanWave\Source.cpp(785,26): warning C4244: '引數': 將 'double' 轉換為 'float'，由於類型不同，可能導致資料遺失
+  正在產生程式碼
+  Previous IPDB not found, fall back to full compilation.
+  All 531 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成程式碼產生
+  GLSL_OceanWave.vcxproj -> C:\Users\ricky\Downloads\HW\CG\hw5\final\x64\Release\GLSL_OceanWave.exe
